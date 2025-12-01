@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raju Majumder | Official Portfolio</title>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:system-ui,-apple-system,Roboto;
+      background:#f3f4f6;
+      color:#111;
+      line-height:1.6;
+      scroll-behavior:smooth;
+    }
+
+    /* HEADER */
+    header{
+      background:linear-gradient(135deg,#0ea5a4,#06b6d4);
+      padding:50px 20px;
+      text-align:center;
+      color:white;
+      animation:fadeIn 1.2s ease;
+    }
+    @keyframes fadeIn{
+      from{opacity:0; transform:translateY(-10px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    header img{
+      width:160px;height:160px;border-radius:50%;
+      object-fit:cover;border:4px solid white;
+      box-shadow:0 4px 20px rgba(0,0,0,.25);
+    }
+    header h1{margin-top:16px;font-size:2.2rem;font-weight:700}
+    header p{opacity:.95;font-size:1.1rem}
+
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+
+    .section{
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      margin-top:20px;
+      box-shadow:0 4px 15px rgba(0,0,0,.07);
+      animation:fade 1s ease;
+    }
+
+    @keyframes fade{
+      from{opacity:0;}
+      to{opacity:1;}
+    }
+
+    h2{margin-bottom:10px;color:#0d9488}
+
+    /* GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));
+      gap:10px;margin-top:10px;
+    }
+    .gallery img{
+      width:100%;border-radius:8px;
+      height:150px;object-fit:cover;
+      transition:.3s;
+    }
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* SOCIAL */
+    .social a{
+      display:inline-block;
+      margin-right:10px;
+      background:#0ea5a4;
+      color:white;
+      padding:8px 14px;
+      border-radius:7px;
+      text-decoration:none;
+      font-size:0.9rem;font-weight:600;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:20px;color:#444;
+      padding:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="YOUR_IMAGE_URL_HERE" alt="Raju Majumder Photo">
+
+  <h1>Raju Majumder</h1>
+  <p>Official Personal Portfolio Website</p>
+</header>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <div class="section">
+    <h2>मेरे बारे में</h2>
+    <p>
+      मेरा नाम <strong>Raju Majumder</strong> है और यह मेरी पूरी पर्सनल वेबसाइट है।  
+      मैं टेक्नोलॉजी, डिजिटल वर्क, डिजाइन, एडिटिंग और ऑनलाइन स्किल्स में रुचि रखता हूँ।  
+      मैं हमेशा नई चीज़ सीखने और खुद को बेहतर बनाने की कोशिश करता हूँ।
+    </p>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="section">
+    <h2>मैं क्या सर्विस देता हूँ?</h2>
+    <p>आप मेरे पास ये काम करवा सकते हैं:</p>
+    <ul>
+      <li>📸 फोटो एडिटिंग</li>
+      <li>🎬 वीडियो एडिटिंग</li>
+      <li>💻 वेबसाइट डिजाइन</li>
+      <li>📱 सोशल मीडिया हैंडलिंग</li>
+      <li>🖼 थंबनेल / लोगो डिजाइन</li>
+    </ul>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <div class="section">
+    <h2>मेरा पोर्टफोलियो</h2>
+    <p>मेरे किए हुए कुछ काम नीचे दिए गए हैं:</p>
+
+    <div class="gallery">
+      <img src="https://i.imgur.com/Qx4Yg5K.jpeg">
+      <img src="https://i.imgur.com/9AuAGZT.jpeg">
+      <img src="https://i.imgur.com/fcgIK1r.jpeg">
+      <img src="https://i.imgur.com/Htuvp9A.jpeg">
+    </div>
+  </div>
+
+  <!-- PHOTO GALLERY -->
+  <div class="section">
+    <h2>फोटो गैलरी</h2>
+    <div class="gallery">
+      <img src="YOUR_IMAGE_URL_HERE">
+      <img src="https://i.imgur.com/KrY9NnE.jpeg">
+      <img src="https://i.imgur.com/6Y0xS8B.jpeg">
+      <img src="https://i.imgur.com/Z4tJq0g.jpeg">
+    </div>
+  </div>
+
+  <!-- SOCIAL LINKS -->
+  <div class="section">
+    <h2>सोशल मीडिया</h2>
+    <p>मुझसे यहाँ जुड़ सकते हैं:</p>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="mailto:youremail@gmail.com">Email</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 • Designed for Raju Majumder
+</footer>
+
+</body>
+</html>
